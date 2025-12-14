@@ -14,7 +14,7 @@ Messagerie	Fedi Chebil	Chatbot IA, questions sur les cours
 🧠 Contexte et besoins éducatifs
 Simple à utiliser : Interface intuitive
 
-Intelligente : IA pour personnaliser l’apprentissage
+
 
 Sécurisée : Protocoles robustes de protection des données
 
